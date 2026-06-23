@@ -179,9 +179,9 @@ After these values have been set, they will be passed to the Infisical agent dur
 ]
 ```
 
-In the above container definition, you'll notice that that the Infisical agent has a `mountPoints` defined.
-This mount point is referencing to the already configured EFS volume as shown below.
-`containerPath` is set to `/infisical-agent` because that is that the folder we have instructed the agent to deposit the credentials to.
+In the above container definition, you'll notice that the Infisical agent has `mountPoints` defined.
+This mount point references the already configured EFS volume as shown below.
+`containerPath` is set to `/infisical-agent` because that is the folder we have instructed the agent to deposit the credentials to.
 
 ```hcl terraform/efs.tf
 resource "aws_efs_file_system" "infisical_efs" {

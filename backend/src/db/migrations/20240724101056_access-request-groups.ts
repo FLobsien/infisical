@@ -151,8 +151,8 @@ export async function up(knex: Knex): Promise<void> {
 
 export async function down(knex: Knex): Promise<void> {
   // We remove project user additional privileges first, because it may delete records in the database where the project membership is not found.
-  // The project membership won't be found on records created by group members. In those cades we just delete the record and continue.
-  // When the additionl privilege record is deleted, it will cascade delete the access request created by the group member.
+  // The project membership won't be found on records created by group members. In those cases we just delete the record and continue.
+  // When the additional privilege record is deleted, it will cascade delete the access request created by the group member.
 
   // ---------- PROJECT USER ADDITIONAL PRIVILEGE ------------
   const hasUserId = await knex.schema.hasColumn(TableName.ProjectUserAdditionalPrivilege, "userId");

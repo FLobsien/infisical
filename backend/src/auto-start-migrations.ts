@@ -252,10 +252,10 @@ const ensureMigrationTables = async (db: Knex, logger: Logger): Promise<void> =>
  *
  * Why not just use `pg_advisory_xact_lock` as we did previously?
  * Because `pg_advisory_xact_lock` will block the transaction until the lock is acquired.
- * We have new migration files that uses CREATE INDEX CONCURRENTLY, it cannot be run in a transaction.
- * Also, it will wait untill all the current transactions are committed.
+ * We have new migration files that use CREATE INDEX CONCURRENTLY, it cannot be run in a transaction.
+ * Also, it will wait until all the current transactions are committed.
  * If there are instances holding `pg_advisory_xact_lock` for migration (it will be in a transaction that's different from the migration transaction)
- * and CREATE INDEX CONCURRENTLY (cannot be run in a transaction) runs in side the migration, we will end up with a deadlock.
+ * and CREATE INDEX CONCURRENTLY (cannot be run in a transaction) runs inside the migration, we will end up with a deadlock.
  *
  * Here's how it works:
  * 1. We acquire the lock by updating the startup lock table (similar to how knex's migration lock works).

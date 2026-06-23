@@ -67,7 +67,7 @@ export const userGroupMembershipDALFactory = (db: TDbClient) => {
   const findGroupMembersNotInProject = async (groupId: string, projectId: string, tx?: Knex) => {
     try {
       // get list of groups in the project with id [projectId]
-      // that that are not the group with id [groupId]
+      // that are not the group with id [groupId]
       const groups: string[] = await (tx || db.replicaNode())(TableName.Membership)
         .where(`${TableName.Membership}.scopeProjectId`, projectId)
         .whereNot(`${TableName.Membership}.actorGroupId`, groupId)

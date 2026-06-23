@@ -24,7 +24,7 @@ Starting your service with the Infisical CLI pulls your secrets from Infisical a
     ```dockerfile
   CMD ["infisical", "run", "--projectId", "<your-project-id>", "--", "[your service start command]"]
 
-# example with single single command
+# example with single command
 
 CMD ["infisical", "run", "--projectId", "<your-project-id>", "--", "npm", "run", "start"]
 
@@ -102,7 +102,7 @@ The drawback of the previous method is that you would have to generate the `INFI
 ```dockerfile
 CMD ["infisical", "run", "--", "[your service start command]"]
 
-# example with single single command
+# example with single command
 CMD ["infisical", "run", "--", "npm", "run", "start"]
 
 # example with multiple commands

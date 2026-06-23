@@ -240,7 +240,7 @@ const createMySQLInfisicalUsers = async (
   }
 
   for await (const { username } of userCredentials) {
-    // check if user exists, and if it does, dont create it
+    // check if user exists, and if it does, don't create it
 
     const existingUser = await client.raw(`SELECT * FROM mysql.user WHERE user = '${username}'`);
 

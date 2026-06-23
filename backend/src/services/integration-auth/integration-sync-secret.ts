@@ -1995,7 +1995,7 @@ const syncSecretsGitHub = async ({
     }
   }
 
-  // Get local copy of decrypted secrets. We cannot decrypt them as we dont have access to GH private key
+  // Get local copy of decrypted secrets. We cannot decrypt them as we don't have access to GH private key
   let encryptedSecrets: GitHubSecret[];
 
   switch (integration.scope) {

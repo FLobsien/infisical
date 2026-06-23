@@ -44,29 +44,29 @@ During your working hours, prioritize the following in this order:
 ### Before You Get On Call
 
 - **Set Up PagerDuty:** Ensure you have the PagerDuty mobile app installed, configured, and notifications enabled for Infisical services.
-- **Access Required Tools:** Verify access to internal network, runbooks on Notion, [https://grafana.infisical.com](https://grafana.infisical.com/), access to aws accounts and any other access you may require.
+- **Access Required Tools:** Verify access to the internal network, runbooks on Notion, [https://grafana.infisical.com](https://grafana.infisical.com/), AWS accounts, and any other access you may require.
 - **AWS Permissions:** You will be granted sufficient AWS permissions before the start of your on-call shift in case you need to access production accounts.
 
 ### At the End of Your Shift
 
-- Post an on-call summary in the Slack channel `#on-call-summaries` at the end of your shift using the following [template](/documentation/engineering/oncall-summery-template). Include notable findings, support inquires and incidents you encountered. 
-  This will helps the rest of the team stay in the loop and open discussions on how to prevent similar issues in the future.
-- Do a **handoff meeting/slack huddle** with the next engineer on call to summarize any outstanding work, unresolved issues, or any incidents that require follow-up. Ensure the next on-call engineer is fully briefed so they can pick up where you left off. **Include Maidul in this hand off call.**
+- Post an on-call summary in the Slack channel `#on-call-summaries` at the end of your shift using the following [template](/documentation/engineering/oncall-summary-template). Include notable findings, support inquiries, and incidents you encountered. 
+  This will help the rest of the team stay in the loop and open discussions on how to prevent similar issues in the future.
+- Do a **handoff meeting/Slack huddle** with the next engineer on call to summarize any outstanding work, unresolved issues, or any incidents that require follow-up. Ensure the next on-call engineer is fully briefed so they can pick up where you left off. **Include Maidul in this handoff call.**
 
 ### When to escalate an incident
 
-If you are paged for incident that you cannot resolve after attempting to debug and mitigate the issue, you should not hesitate to escalate and page others in. 
+If you are paged for an incident that you cannot resolve after attempting to debug and mitigate the issue, you should not hesitate to escalate and page others in.
 It’s better to get help sooner rather than later to minimize the impact on customers. 
 
 - **Paging relevant teammate:** If you’ve tried resolving an issue on your own and need additional help, page another engineer who might be relevant through PagerDuty.
 - **Escalating to Maidul:** You can page Maidul at any time if you think it would be helpful.
 
-### How to be successful on you rotations
+### How to be successful on your rotations
 
 - Be on top of all changes that get merged into main. This will help you be aware of any changes that might cause issues.
 - When responding to support inquiries, double check your replies and make sure they are well written and typo-free. Always acknowledge inquiries quickly to make customers feel valued, and suggest a meeting or huddle if you need more clarity on their issues.
 - When customers raise support inquiries, always consider what could have been done to make the inquiry self-serve. Could adding a tooltip next to the relevant feature provide clarity? Maybe the documentation could be more detailed or better organized?
-- Document all of your notable support/findings/incidents/feature requests during on call so that it is easy to create your on call summary at the end of your on call shift.
+- Document all of your notable support findings, incidents, and feature requests during on call so that it is easy to create your on-call summary at the end of your on-call shift.
 
 ### Resources
 
@@ -75,4 +75,4 @@ It’s better to get help sooner rather than later to minimize the impact on cus
 - [View metrics on Grafana](https://grafana.infisical.com/)
 - [Metabase](https://analytics.internal.infisical.com/)
 - [Run books](https://www.notion.so/Runbooks-19e534883d6b4621b8c712194edbb687?pvs=21)
-- [On call summary template](/documentation/engineering/oncall-summery-template)
+- [On-call summary template](/documentation/engineering/oncall-summary-template)
